@@ -15,7 +15,7 @@
 @font-face{font-family:BVP;src:url(BeVietnamPro-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#efe9dd url(paper-grain.png);background-blend-mode:multiply;color:#1a1a1a;font-family:BVP,system-ui,sans-serif;font-size:16px;line-height:1.5;min-height:100vh;border-bottom:8px solid #c84e00}
-main{max-width:520px;margin:0 auto;padding:40px 20px 48px}
+main{max-width:560px;margin:0 auto;padding:40px 20px 48px}
 .logo{display:block;width:240px;max-width:70%;height:auto;margin:0 auto 20px}
 .tag{text-align:center;color:#57514a;margin-bottom:6px}
 .motto{text-align:center;font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:14px;color:#a64200;margin-bottom:28px}
@@ -25,11 +25,12 @@ main{max-width:520px;margin:0 auto;padding:40px 20px 48px}
 .btn.primary:hover,.btn.primary:focus-visible{background:#a64200;border-color:#a64200}
 .btn small{display:block;font-family:BVP;font-weight:400;text-transform:none;letter-spacing:0;font-size:13px;opacity:.85}
 h2{font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:#a64200;margin:36px 0 8px;padding-bottom:8px;border-bottom:1px solid #d6ccb9}
-ul{list-style:none}
-li a{display:flex;gap:14px;padding:12px 2px;border-bottom:1px solid #d6ccb9;text-decoration:none;color:#1a1a1a}
-li a:hover .t,li a:focus-visible .t{color:#a64200;text-decoration:underline}
-.d{flex:0 0 46px;color:#57514a;font-size:14px;padding-top:1px}
-.t{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:12px}
+.cell{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#d6ccb9}
+.cell img{display:block;width:100%;height:100%;object-fit:cover;transition:opacity .15s}
+.cell:hover img,.cell:focus-visible img{opacity:.85}
+.cell:focus-visible{outline:3px solid #c84e00;outline-offset:-3px}
+.cap{position:absolute;right:4px;bottom:4px;background:rgba(26,26,26,.72);color:#fff;font-size:11px;line-height:1;padding:3px 5px}
 [data-pub]{display:none}
 footer{text-align:center;color:#57514a;font-size:13px;margin-top:28px}
 footer a{color:#a64200}
@@ -45,26 +46,26 @@ footer a{color:#a64200}
 <a class="btn" href="https://community.ludo.school">Cộng đồng Ludo School</a>
 <a class="btn" href="https://www.facebook.com/school.ludo">Fanpage Facebook</a>
 <a class="btn" href="mailto:contact@ludo.school">Liên hệ · contact@ludo.school</a>
-<h2>Bài viết trên Instagram</h2>
-<ul>
-<li data-pub="2027-01-09T08:00:00+07:00"><a href="https://www.ludo.school/p/man-choi-au-tien-hay-nhat-la-man?utm_source=instagram&amp;utm_medium=bio"><span class="d">09/01</span><span class="t">Màn chơi đầu hay nhất dạy mà không cần lời</span></a></li>
-<li data-pub="2027-01-06T08:00:00+07:00"><a href="https://www.ludo.school/p/gio-choi-au-tien-quyet-inh-so-phan?utm_source=instagram&amp;utm_medium=bio"><span class="d">06/01</span><span class="t">Giờ chơi đầu tiên quyết định số phận trò chơi</span></a></li>
-<li><a href="https://www.ludo.school/p/oan-ket-cuoi-cung-cua-nier-automata?utm_source=instagram&amp;utm_medium=bio"><span class="d">12/12</span><span class="t">NieR Automata đòi bạn hy sinh file save</span></a></li>
-<li><a href="https://www.ludo.school/p/oan-ket-hay-khien-nguoi-choi-tha?utm_source=instagram&amp;utm_medium=bio"><span class="d">09/12</span><span class="t">Đoạn kết hay khiến ta tha thứ cả hành trình</span></a></li>
-<li><a href="https://www.ludo.school/p/spotify-wrapped-bien-mot-nam-nghe?utm_source=instagram&amp;utm_medium=bio"><span class="d">05/12</span><span class="t">Spotify Wrapped và nghi lễ khoe bản sắc</span></a></li>
-<li><a href="https://www.ludo.school/p/papers-please-cho-ta-nem-su-tam-thuong?utm_source=instagram&amp;utm_medium=bio"><span class="d">28/11</span><span class="t">Papers, Please và sự tầm thường của cái ác</span></a></li>
-<li><a href="https://www.ludo.school/p/qua-nhieu-lua-chon-khien-nguoi-dung?utm_source=instagram&amp;utm_medium=bio"><span class="d">25/11</span><span class="t">Quá nhiều lựa chọn khiến người dùng bỏ đi</span></a></li>
-<li><a href="https://www.ludo.school/p/nut-mac-inh-la-lua-chon-quyen-luc?utm_source=instagram&amp;utm_medium=bio"><span class="d">21/11</span><span class="t">Nút mặc định là lựa chọn quyền lực nhất</span></a></li>
-<li><a href="https://www.ludo.school/p/lua-chon-hay-nhat-la-lua-chon-khong?utm_source=instagram&amp;utm_medium=bio"><span class="d">18/11</span><span class="t">Lựa chọn hay nhất không có đáp án đúng</span></a></li>
-<li><a href="https://www.ludo.school/p/clementine-se-nho-ieu-o-cot-truyen?utm_source=instagram&amp;utm_medium=bio"><span class="d">14/11</span><span class="t">Clementine sẽ nhớ điều đó</span></a></li>
-<li><a href="https://www.ludo.school/p/kien-truc-lua-chon-quyet-inh-thay?utm_source=instagram&amp;utm_medium=bio"><span class="d">11/11</span><span class="t">Kiến trúc lựa chọn quyết định thay bạn</span></a></li>
-<li><a href="https://www.ludo.school/p/cam-giac-uoc-chon-quan-trong-hon?utm_source=instagram&amp;utm_medium=bio"><span class="d">07/11</span><span class="t">Cảm giác được chọn quan trọng hơn sự lựa chọn</span></a></li>
-<li><a href="https://www.ludo.school/p/truyen-phan-nhanh-hay-nho-nut-that?utm_source=instagram&amp;utm_medium=bio"><span class="d">04/11</span><span class="t">Truyện phân nhánh hay nhờ nút thắt</span></a></li>
-<li><a href="https://www.ludo.school/p/noi-so-mat-mat-giu-nguoi-dung-o-lai?utm_source=instagram&amp;utm_medium=bio"><span class="d">28/10</span><span class="t">Nỗi sợ mất mát giữ chân người dùng</span></a></li>
-<li><a href="https://www.ludo.school/p/con-quai-vat-ang-so-nhat-la-con-quai?utm_source=instagram&amp;utm_medium=bio"><span class="d">24/10</span><span class="t">Con quái vật bạn chưa kịp nhìn thấy</span></a></li>
-<li><a href="https://www.ludo.school/p/he-thong-ao-dien-ai-ieu-phoi-noi?utm_source=instagram&amp;utm_medium=bio"><span class="d">21/10</span><span class="t">Đạo diễn AI điều phối nỗi sợ</span></a></li>
-<li><a href="https://www.ludo.school/p/chung-ta-tu-nguyen-tra-tien-e-so?utm_source=instagram&amp;utm_medium=bio"><span class="d">17/10</span><span class="t">Vì sao ta trả tiền để được sợ?</span></a></li>
-</ul>
+<h2>Bài viết · chạm ảnh để đọc</h2>
+<div class="grid">
+<a class="cell" data-pub="2027-01-09T08:00:00+07:00" href="https://www.ludo.school/p/man-choi-au-tien-hay-nhat-la-man?utm_source=instagram&amp;utm_medium=bio"><img src="p17.jpg" alt="Màn chơi đầu hay nhất dạy mà không cần lời" loading="lazy" width="480" height="600"><span class="cap">09/01</span></a>
+<a class="cell" data-pub="2027-01-06T08:00:00+07:00" href="https://www.ludo.school/p/gio-choi-au-tien-quyet-inh-so-phan?utm_source=instagram&amp;utm_medium=bio"><img src="p16.jpg" alt="Giờ chơi đầu tiên quyết định số phận trò chơi" loading="lazy" width="480" height="600"><span class="cap">06/01</span></a>
+<a class="cell" href="https://www.ludo.school/p/oan-ket-cuoi-cung-cua-nier-automata?utm_source=instagram&amp;utm_medium=bio"><img src="p15.jpg" alt="NieR Automata đòi bạn hy sinh file save" loading="lazy" width="480" height="600"><span class="cap">12/12</span></a>
+<a class="cell" href="https://www.ludo.school/p/oan-ket-hay-khien-nguoi-choi-tha?utm_source=instagram&amp;utm_medium=bio"><img src="p14.jpg" alt="Đoạn kết hay khiến ta tha thứ cả hành trình" loading="lazy" width="480" height="600"><span class="cap">09/12</span></a>
+<a class="cell" href="https://www.ludo.school/p/spotify-wrapped-bien-mot-nam-nghe?utm_source=instagram&amp;utm_medium=bio"><img src="p13.jpg" alt="Spotify Wrapped và nghi lễ khoe bản sắc" loading="lazy" width="480" height="600"><span class="cap">05/12</span></a>
+<a class="cell" href="https://www.ludo.school/p/papers-please-cho-ta-nem-su-tam-thuong?utm_source=instagram&amp;utm_medium=bio"><img src="p12.jpg" alt="Papers, Please và sự tầm thường của cái ác" loading="lazy" width="480" height="600"><span class="cap">28/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/qua-nhieu-lua-chon-khien-nguoi-dung?utm_source=instagram&amp;utm_medium=bio"><img src="p11.jpg" alt="Quá nhiều lựa chọn khiến người dùng bỏ đi" loading="lazy" width="480" height="600"><span class="cap">25/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/nut-mac-inh-la-lua-chon-quyen-luc?utm_source=instagram&amp;utm_medium=bio"><img src="p10.jpg" alt="Nút mặc định là lựa chọn quyền lực nhất" loading="lazy" width="480" height="600"><span class="cap">21/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/lua-chon-hay-nhat-la-lua-chon-khong?utm_source=instagram&amp;utm_medium=bio"><img src="p09.jpg" alt="Lựa chọn hay nhất không có đáp án đúng" loading="lazy" width="480" height="600"><span class="cap">18/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/clementine-se-nho-ieu-o-cot-truyen?utm_source=instagram&amp;utm_medium=bio"><img src="p08.jpg" alt="Clementine sẽ nhớ điều đó" loading="lazy" width="480" height="600"><span class="cap">14/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/kien-truc-lua-chon-quyet-inh-thay?utm_source=instagram&amp;utm_medium=bio"><img src="p07.jpg" alt="Kiến trúc lựa chọn quyết định thay bạn" loading="lazy" width="480" height="600"><span class="cap">11/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/cam-giac-uoc-chon-quan-trong-hon?utm_source=instagram&amp;utm_medium=bio"><img src="p06.jpg" alt="Cảm giác được chọn quan trọng hơn sự lựa chọn" loading="lazy" width="480" height="600"><span class="cap">07/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/truyen-phan-nhanh-hay-nho-nut-that?utm_source=instagram&amp;utm_medium=bio"><img src="p05.jpg" alt="Truyện phân nhánh hay nhờ nút thắt" loading="lazy" width="480" height="600"><span class="cap">04/11</span></a>
+<a class="cell" href="https://www.ludo.school/p/noi-so-mat-mat-giu-nguoi-dung-o-lai?utm_source=instagram&amp;utm_medium=bio"><img src="p04.jpg" alt="Nỗi sợ mất mát giữ chân người dùng" loading="lazy" width="480" height="600"><span class="cap">28/10</span></a>
+<a class="cell" href="https://www.ludo.school/p/con-quai-vat-ang-so-nhat-la-con-quai?utm_source=instagram&amp;utm_medium=bio"><img src="p03.jpg" alt="Con quái vật bạn chưa kịp nhìn thấy" loading="lazy" width="480" height="600"><span class="cap">24/10</span></a>
+<a class="cell" href="https://www.ludo.school/p/he-thong-ao-dien-ai-ieu-phoi-noi?utm_source=instagram&amp;utm_medium=bio"><img src="p02.jpg" alt="Đạo diễn AI điều phối nỗi sợ" loading="lazy" width="480" height="600"><span class="cap">21/10</span></a>
+<a class="cell" href="https://www.ludo.school/p/chung-ta-tu-nguyen-tra-tien-e-so?utm_source=instagram&amp;utm_medium=bio"><img src="p01.jpg" alt="Vì sao ta trả tiền để được sợ?" loading="lazy" width="480" height="600"><span class="cap">17/10</span></a>
+</div>
 <footer>© Ludo School · <a href="https://www.ludo.school">ludo.school</a></footer>
 </main>
 <script>
