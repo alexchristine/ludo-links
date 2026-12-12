@@ -30,6 +30,7 @@ li a{display:flex;gap:14px;padding:12px 2px;border-bottom:1px solid #d6ccb9;text
 li a:hover .t,li a:focus-visible .t{color:#a64200;text-decoration:underline}
 .d{flex:0 0 46px;color:#57514a;font-size:14px;padding-top:1px}
 .t{font-weight:600}
+[data-pub]{display:none}
 footer{text-align:center;color:#57514a;font-size:13px;margin-top:28px}
 footer a{color:#a64200}
 </style>
@@ -46,6 +47,8 @@ footer a{color:#a64200}
 <a class="btn" href="mailto:contact@ludo.school">Liên hệ · contact@ludo.school</a>
 <h2>Bài viết trên Instagram</h2>
 <ul>
+<li data-pub="2027-01-09T08:00:00+07:00"><a href="https://www.ludo.school/p/man-choi-au-tien-hay-nhat-la-man?utm_source=instagram&amp;utm_medium=bio"><span class="d">09/01</span><span class="t">Màn chơi đầu hay nhất dạy mà không cần lời</span></a></li>
+<li data-pub="2027-01-06T08:00:00+07:00"><a href="https://www.ludo.school/p/gio-choi-au-tien-quyet-inh-so-phan?utm_source=instagram&amp;utm_medium=bio"><span class="d">06/01</span><span class="t">Giờ chơi đầu tiên quyết định số phận trò chơi</span></a></li>
 <li><a href="https://www.ludo.school/p/oan-ket-cuoi-cung-cua-nier-automata?utm_source=instagram&amp;utm_medium=bio"><span class="d">12/12</span><span class="t">NieR Automata đòi bạn hy sinh file save</span></a></li>
 <li><a href="https://www.ludo.school/p/oan-ket-hay-khien-nguoi-choi-tha?utm_source=instagram&amp;utm_medium=bio"><span class="d">09/12</span><span class="t">Đoạn kết hay khiến ta tha thứ cả hành trình</span></a></li>
 <li><a href="https://www.ludo.school/p/spotify-wrapped-bien-mot-nam-nghe?utm_source=instagram&amp;utm_medium=bio"><span class="d">05/12</span><span class="t">Spotify Wrapped và nghi lễ khoe bản sắc</span></a></li>
@@ -64,5 +67,8 @@ footer a{color:#a64200}
 </ul>
 <footer>© Ludo School · <a href="https://www.ludo.school">ludo.school</a></footer>
 </main>
+<script>
+(function(){var n=Date.now();document.querySelectorAll('[data-pub]').forEach(function(e){if(Date.parse(e.getAttribute('data-pub'))<=n)e.removeAttribute('data-pub');});})();
+</script>
 </body>
 </html>
