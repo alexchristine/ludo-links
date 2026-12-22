@@ -1,0 +1,26 @@
+/* Ludo motion: kiểu cho ludo-motion.js. Màu lấy từ biến của từng trang (--lm-ink, --lm-paper, --lm-accent). */
+.lm-has-pill{position:relative;isolation:isolate}
+.lm-has-pill>button{position:relative;z-index:1;transition:color .18s}
+.lm-pill{position:absolute;left:0;top:0;z-index:0;pointer-events:none;background:var(--lm-ink,#1a1a1a);border-radius:var(--lm-pill-r,0);will-change:transform,width,height}
+
+.lm-odo{white-space:nowrap}
+.lm-odo-c{position:relative;display:inline-block;height:1.2em;line-height:1.2em;vertical-align:baseline;clip-path:inset(0 -2px);-webkit-text-fill-color:transparent}
+.lm-odo-s{position:absolute;left:0;right:0;top:0;white-space:pre;text-align:center;line-height:1.2em;-webkit-text-fill-color:currentColor}
+
+.lm-roll{position:absolute;display:flex;align-items:center;gap:0;white-space:pre;overflow:hidden;pointer-events:none;color:var(--lm-muted,#7a736a)}
+.lm-roll-slot{position:relative;display:inline-block;flex:1;align-self:stretch}
+.lm-roll-w{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;white-space:nowrap;color:var(--lm-ink,#1a1a1a);opacity:.72}
+.lm-roll.lm-focus .lm-roll-w{opacity:.45}
+
+.lm-empty{display:flex;align-items:center;gap:16px}
+.lm-empty[hidden]{display:none}
+.lm-lens{flex:none;color:var(--lm-ink,#1a1a1a);overflow:visible}
+.lm-lens .lm-q{font:800 26px Display,Montserrat,system-ui,sans-serif;fill:var(--lm-accent,#c84e00);transform-box:fill-box;transform-origin:center}
+
+.lm-copied{display:inline-flex!important;align-items:center;gap:8px}
+.lm-check{width:1.25em;height:1em;flex:none;overflow:visible}
+
+dialog.lm-pop::backdrop{opacity:var(--lm-dim,1);animation:lm-dim .25s ease-out}
+@keyframes lm-dim{from{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){dialog.lm-pop::backdrop{animation:none}.lm-has-pill>button{transition:none}}

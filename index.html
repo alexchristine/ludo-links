@@ -23,6 +23,7 @@ main{max-width:560px;margin:0 auto;padding:40px 20px 48px}
 .btn.primary{background:#c84e00;border-color:#c84e00;color:#fff}
 .btn:hover,.btn:focus-visible{background:#1a1a1a;color:#fff;outline:none}
 .btn.primary:hover,.btn.primary:focus-visible{background:#a64200;border-color:#a64200}
+.mailrow{display:grid;grid-template-columns:1fr auto;gap:8px}.mailrow .btn{margin-bottom:12px}.btn.copy{font:inherit;font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:15px;cursor:pointer;width:64px;padding:0;display:grid;place-items:center}.btn.copy.lm-copied{justify-content:center}.btn.copy.lm-copied span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .btn small{display:block;font-family:BVP;font-weight:400;text-transform:none;letter-spacing:0;font-size:13px;opacity:.85}
 h2{font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:#a64200;margin:36px 0 8px;padding-bottom:8px;border-bottom:1px solid #d6ccb9}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:12px}
@@ -35,6 +36,7 @@ h2{font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.
 footer{text-align:center;color:#57514a;font-size:13px;margin-top:28px}
 footer a{color:#a64200}
 </style>
+<link rel="stylesheet" href="ludo-motion.css">
 </head>
 <body>
 <main>
@@ -46,7 +48,7 @@ footer a{color:#a64200}
 <a class="btn" href="https://lab.ludo.school/?utm_source=instagram&amp;utm_medium=bio">Ludo Lab · Thư viện mở<small>Sách, bài viết, video về game, miễn phí và hợp pháp</small></a>
 <a class="btn" href="https://community.ludo.school">Cộng đồng Ludo School</a>
 <a class="btn" href="https://www.facebook.com/school.ludo">Fanpage Facebook</a>
-<a class="btn" href="mailto:contact@ludo.school">Liên hệ · contact@ludo.school</a>
+<div class="mailrow"><a class="btn" href="mailto:contact@ludo.school">Liên hệ qua email<small>contact@ludo.school</small></a><button class="btn copy" type="button" aria-label="Chép địa chỉ email contact@ludo.school" title="Chép địa chỉ email"><svg viewBox="-20 -20 40 40" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="-13" y="-15" width="19" height="21" rx="3"/><rect x="-5" y="-6" width="19" height="21" rx="3"/></g></svg></button></div>
 <h2>Bài viết · chạm ảnh để đọc</h2>
 <div class="grid">
 <a class="cell" data-pub="2027-01-20T08:00:00+07:00" href="https://www.ludo.school/p/trao-het-suc-manh-roi-tuoc-i-la-cu?utm_source=instagram&amp;utm_medium=bio"><img src="p22.jpg" alt="Trao hết sức mạnh rồi tước đi" loading="lazy" width="480" height="600"><span class="cap">20/01</span></a>
@@ -76,6 +78,13 @@ footer a{color:#a64200}
 </main>
 <script>
 (function(){var n=Date.now();document.querySelectorAll('[data-pub]').forEach(function(e){if(Date.parse(e.getAttribute('data-pub'))<=n)e.removeAttribute('data-pub');});})();
+</script>
+<script src="ludo-motion.js"></script>
+<script>
+(function(){var M=window.LudoMotion;if(!M)return;
+document.querySelectorAll('a.btn').forEach(function(b){M.pressScale(b,.035);});
+document.querySelectorAll('.cell').forEach(function(c){M.pressScale(c,.05);});
+var c=document.querySelector('.btn.copy');if(c)M.copyButton(c,function(){return 'contact@ludo.school';},'Đã chép email');})();
 </script>
 </body>
 </html>
