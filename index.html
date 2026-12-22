@@ -21,8 +21,16 @@ main{max-width:560px;margin:0 auto;padding:40px 20px 48px}
 .motto{text-align:center;font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:14px;color:#a64200;margin-bottom:28px}
 .btn{display:block;text-decoration:none;text-align:center;font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:15px;padding:16px 18px;margin-bottom:12px;border:2px solid #1a1a1a;color:#1a1a1a;background:#f8f5ef}
 .btn.primary{background:#c84e00;border-color:#c84e00;color:#fff}
-.btn:hover,.btn:focus-visible{background:#1a1a1a;color:#fff;outline:none}
-.btn.primary:hover,.btn.primary:focus-visible{background:#a64200;border-color:#a64200}
+.btn{background-image:linear-gradient(#1a1a1a,#1a1a1a);background-repeat:no-repeat;background-size:0 100%;transition:background-size .3s cubic-bezier(.2,.7,.2,1),color .18s,border-color .18s;-webkit-tap-highlight-color:transparent}
+.btn.primary{background-image:linear-gradient(#a64200,#a64200)}
+.btn:focus-visible{background-size:100% 100%;color:#fff;outline:none}
+.btn.primary:focus-visible{border-color:#a64200}
+@media (hover:hover){.btn:hover{background-size:100% 100%;color:#fff}.btn.primary:hover{border-color:#a64200}}
+.cell{-webkit-tap-highlight-color:transparent}
+/* vào trang: các khối trồi lên lần lượt */
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+.in{animation:rise .42s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i)*50ms)}
+@media (prefers-reduced-motion:reduce){.in{animation:none}.btn{transition:none}}
 .mailrow{display:grid;grid-template-columns:1fr auto;gap:8px}.mailrow .btn{margin-bottom:12px}.btn.copy{font:inherit;font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:15px;cursor:pointer;width:64px;padding:0;display:grid;place-items:center}.btn.copy.lm-copied{justify-content:center}.btn.copy.lm-copied span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .btn small{display:block;font-family:BVP;font-weight:400;text-transform:none;letter-spacing:0;font-size:13px;opacity:.85}
 h2{font-family:Display;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:#a64200;margin:36px 0 8px;padding-bottom:8px;border-bottom:1px solid #d6ccb9}
@@ -40,16 +48,16 @@ footer a{color:#a64200}
 </head>
 <body>
 <main>
-<img class="logo" src="logo.png" alt="LUDO SCHOOL" width="1100" height="220">
-<p class="tag">Cảm thụ &amp; lý luận liên ngành cho người thực hành sáng tạo, khởi đi từ Game.</p>
-<p class="motto">“Tôi chơi” — với thái độ nghiêm cẩn</p>
-<a class="btn primary" href="https://www.ludo.school/subscribe?utm_source=instagram&amp;utm_medium=bio">Đăng ký newsletter miễn phí<small>Bài phân tích mới mỗi tuần</small></a>
-<a class="btn" href="https://www.ludo.school/?utm_source=instagram&amp;utm_medium=bio">Đọc newsletter Ludo School</a>
-<a class="btn" href="https://lab.ludo.school/?utm_source=instagram&amp;utm_medium=bio">Ludo Lab · Thư viện mở<small>Sách, bài viết, video về game, miễn phí và hợp pháp</small></a>
-<a class="btn" href="https://community.ludo.school">Cộng đồng Ludo School</a>
-<a class="btn" href="https://www.facebook.com/school.ludo">Fanpage Facebook</a>
-<div class="mailrow"><a class="btn" href="mailto:contact@ludo.school">Liên hệ qua email<small>contact@ludo.school</small></a><button class="btn copy" type="button" aria-label="Chép địa chỉ email contact@ludo.school" title="Chép địa chỉ email"><svg viewBox="-20 -20 40 40" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="-13" y="-15" width="19" height="21" rx="3"/><rect x="-5" y="-6" width="19" height="21" rx="3"/></g></svg></button></div>
-<h2>Bài viết · chạm ảnh để đọc</h2>
+<img class="in logo" style="--i:0" src="logo.png" alt="LUDO SCHOOL" width="1100" height="220">
+<p class="in tag" style="--i:1">Cảm thụ &amp; lý luận liên ngành cho người thực hành sáng tạo, khởi đi từ Game.</p>
+<p class="in motto" style="--i:2">“Tôi chơi” — với thái độ nghiêm cẩn</p>
+<a class="in btn primary" style="--i:3" href="https://www.ludo.school/subscribe?utm_source=instagram&amp;utm_medium=bio">Đăng ký newsletter miễn phí<small>Bài phân tích mới mỗi tuần</small></a>
+<a class="in btn" href="https://www.ludo.school/?utm_source=instagram&amp;utm_medium=bio" style="--i:4">Đọc newsletter Ludo School</a>
+<a class="in btn" href="https://lab.ludo.school/?utm_source=instagram&amp;utm_medium=bio" style="--i:5">Ludo Lab · Thư viện mở<small>Sách, bài viết, video về game, miễn phí và hợp pháp</small></a>
+<a class="in btn" href="https://community.ludo.school" style="--i:6">Cộng đồng Ludo School</a>
+<a class="in btn" href="https://www.facebook.com/school.ludo" style="--i:7">Fanpage Facebook</a>
+<div class="in mailrow" style="--i:8"><a class="btn" href="mailto:contact@ludo.school">Liên hệ qua email<small>contact@ludo.school</small></a><button class="btn copy" type="button" aria-label="Chép địa chỉ email contact@ludo.school" title="Chép địa chỉ email"><svg viewBox="-20 -20 40 40" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="-13" y="-15" width="19" height="21" rx="3"/><rect x="-5" y="-6" width="19" height="21" rx="3"/></g></svg></button></div>
+<h2 class="in" style="--i:9">Bài viết · chạm ảnh để đọc</h2>
 <div class="grid">
 <a class="cell" data-pub="2027-01-20T08:00:00+07:00" href="https://www.ludo.school/p/trao-het-suc-manh-roi-tuoc-i-la-cu?utm_source=instagram&amp;utm_medium=bio"><img src="p22.jpg" alt="Trao hết sức mạnh rồi tước đi" loading="lazy" width="480" height="600"><span class="cap">20/01</span></a>
 <a class="cell" data-pub="2027-01-16T08:00:00+07:00" href="https://www.ludo.school/p/cau-mo-au-cua-mot-tac-pham-la-loi?utm_source=instagram&amp;utm_medium=bio"><img src="p21.jpg" alt="Câu mở đầu là lời hứa với người thưởng thức" loading="lazy" width="480" height="600"><span class="cap">16/01</span></a>
@@ -82,9 +90,20 @@ footer a{color:#a64200}
 <script src="ludo-motion.js"></script>
 <script>
 (function(){var M=window.LudoMotion;if(!M)return;
-document.querySelectorAll('a.btn').forEach(function(b){M.pressScale(b,.035);});
-document.querySelectorAll('.cell').forEach(function(c){M.pressScale(c,.05);});
-var c=document.querySelector('.btn.copy');if(c)M.copyButton(c,function(){return 'contact@ludo.school';},'Đã chép email');})();
+var buzz=function(p){try{if(navigator.vibrate)navigator.vibrate(p)}catch(e){}};
+/* nút: lún khi chạm, rung rất nhẹ trên Android */
+document.querySelectorAll('a.btn').forEach(function(b){M.pressScale(b,.035);b.addEventListener('pointerdown',function(){buzz(6)});});
+/* ô bài viết: lún và tối đi một chút như ấn vào giấy */
+document.querySelectorAll('.cell').forEach(function(c){var img=c.querySelector('img');
+  M.press(c,function(d){c.style.transform=d?'scale('+(1-.05*d).toFixed(4)+')':'';img.style.filter=d?'brightness('+(1-.18*d).toFixed(3)+')':'';});
+  c.addEventListener('pointerdown',function(){buzz(6)});});
+/* ô bài viết hiện dần khi cuộn tới, lệch nhịp theo cột */
+if(!M.reduced()&&'IntersectionObserver' in window&&Element.prototype.animate){
+  var seen=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;seen.unobserve(e.target);
+    var col=Array.prototype.indexOf.call(e.target.parentNode.querySelectorAll('.cell:not([data-pub])'),e.target)%3;
+    e.target.animate([{opacity:0,transform:'translateY(14px) scale(.97)'},{opacity:1,transform:'none'}],{duration:420,delay:col*60,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'});});},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.cell:not([data-pub])').forEach(function(c){seen.observe(c)});}
+var c=document.querySelector('.btn.copy');if(c){M.copyButton(c,function(){return 'contact@ludo.school';},'Đã chép email');c.addEventListener('click',function(){buzz([8,40,8])});}})();
 </script>
 </body>
 </html>
